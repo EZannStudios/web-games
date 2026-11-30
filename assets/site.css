@@ -262,6 +262,7 @@ footer .socials { margin-bottom: 20px; }
 .socials .s-youtube { --brand: #ff2a4f; }
 .socials .s-tiktok { --brand: #25f4ee; }
 .socials .s-tiktok svg { filter: drop-shadow(1.5px 1.5px 0 #fe2c55); }
+.socials .s-instagram { --brand: #ff3f8e; }
 .socials .s-x { --brand: #f2f2f7; }
 /* compact: icon-only circles (game page top bar) */
 .socials.compact { gap: 8px; flex-wrap: nowrap; }
@@ -270,10 +271,10 @@ footer .socials { margin-bottom: 20px; }
 .topbar-right { display: flex; align-items: center; gap: 18px; }
 .topbar .back { white-space: nowrap; }
 @media (max-width: 520px) {
-  .topbar .home-logo img { width: 104px; }
-  .topbar-right { gap: 10px; }
-  .socials.compact { gap: 6px; }
-  .socials.compact a { width: 32px; height: 32px; }
-  .socials.compact svg { width: 16px; height: 16px; }
-  .topbar .back { font-size: 13px; }
+  .topbar .home-logo img { width: 96px; }
+  .topbar-right { gap: 8px; }
+  .socials.compact { gap: 5px; }
+  .socials.compact a { width: 30px; height: 30px; }
+  .socials.compact svg { width: 15px; height: 15px; }
+  .topbar .back { font-size: 12.5px; }
 }
