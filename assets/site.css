@@ -215,3 +215,27 @@ footer {
   font-size: 14px;
   text-align: center;
 }
+
+/* Social icons: home header (under the tagline) and every footer */
+.socials { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+header.home .socials { margin-top: 20px; }
+footer .socials { margin-bottom: 16px; }
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #12122080;
+  color: var(--text);
+  transition: color .15s ease, border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+}
+.socials svg { width: 20px; height: 20px; fill: currentColor; }
+.socials a:hover, .socials a:focus-visible {
+  color: var(--neon-b);
+  border-color: var(--neon-b);
+  box-shadow: 0 0 18px -6px var(--neon-b);
+  transform: translateY(-2px);
+}
